@@ -1,0 +1,10 @@
+print("Welcome to the career calculator")
+car = float(input("How much is your dream car?"))
+home = float(input("How much is your dream home?"))
+car_note_amount = ((car * 1.2) / 60)
+mortgage_amount = ((home * 1.1) / 300)
+total_car_and_home = car_note_amount + mortgage_amount
+expected_take_home_amount = total_car_and_home * 4
+print(f"Your expected monthly car note amount should be {car_note_amount}$")
+print(f"Your expected monthly mortagage amount should be {mortgage_amount}$")
+print(f"You dream job should pay you {expected_take_home_amount}$ per month")
