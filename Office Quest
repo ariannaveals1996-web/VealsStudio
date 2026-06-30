@@ -1,0 +1,27 @@
+(r"""
+...                  .'     `'.
+...                 /     ____ \
+...                |    .'_  _\/
+...                /    ) a  a|         .----.
+...               /    (    > |        /|     '--.
+...              (      ) ._  /        ||    ]|   `-.
+...              )    _/-.__.'`\       ||    ]|    ::|
+...             (  .-'`-.   \__ )      ||    ]|    ::|
+...              `/      `-./  `.      ||    ]|    ::|
+...             _ |    \      \  \     \|    ]|   .-'
+...            / \|     \   \  \  \     L.__  .--'(
+...           |   |\     `. /  /   \  ,---|_      \---------,
+...           |   `\'.     '. /`\   \/ .--._|=-    |_      /|
+...           |     \ '.     '._ './`\/ .-'          '.   / |
+...           |     |   `'.     `;-:-;`)|             |-./  |
+...           |    /_      `'--./_  ` )/'-------------')/)  |
+ """)
+print("Welcome to OFFICE QUEST.")
+print("Your mission is to get a raise from your boss!")
+choice1 = input("You are at your desk and you are given 2 choice to do? Type left to check email. Type right to take an early lunch.")
+if choice1 == left:
+   print("GOOD JOB! You picked correct!")
+if choice2 == right:
+   print("You lose! Your boss tells you to pack your bags and leave.")
+ # continue in game
+else:
